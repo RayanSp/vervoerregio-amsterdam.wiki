@@ -1,7 +1,7 @@
 # vervoerregio-amsterdam | Release Canditate v2
 
- - [Analyseren]()
- - [Ontwerpen]()
- - [Bouwen]()
- - [Integreren]()
- - [Testen]()
+ - [Analyseren🔎](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/1.-Analyseren)
+ - [Ontwerpen🖌]()
+ - [Bouwen🔨]()
+ - [Integreren🚀]()
+ - [Testen📱]()
