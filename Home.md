@@ -3,7 +3,7 @@
 ## DLC
  - [Analyseren🔎](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/1.-Analyseren)
  - [Ontwerpen🖌](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/2.-Ontwerpen)
- - [Bouwen🔨]()
+ - [Bouwen🔨](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/3.-Bouwen)
  - [Integreren🚀](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/4.-Integreren)
  - [Testen📱](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/5.-Testen)
 
