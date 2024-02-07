@@ -8,5 +8,5 @@
  - [Testen📱]()
 
 ## A11Y & W3 Validator 
- - [A11Y]()
+ - [A11Y](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/6.-A11Y)
  - [W3 Validator]()
