@@ -10,3 +10,6 @@
 ## A11Y & W3 Validator 
  - [A11Y](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/6.-A11Y)
  - [W3 Validator](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/7.-W3-validator)
+
+## Reviews
+ - [Opdrachtgever meetings](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/8.-Opdrachtgever-meetings)
