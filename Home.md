@@ -1,4 +1,4 @@
-# vervoerregio-amsterdam | Release Canditate v2
+# Vervoerregio-Amsterdam | Release Canditate v2
 
 ## DLC
  - [Analyseren🔎](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/1.-Analyseren)
