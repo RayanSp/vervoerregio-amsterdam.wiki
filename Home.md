@@ -13,3 +13,4 @@
 
 ## Reviews
  - [Opdrachtgever meetings](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/8.-Opdrachtgever-meetings)
+ - [Sprint reviews](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/9.-Sprint-reviews)
