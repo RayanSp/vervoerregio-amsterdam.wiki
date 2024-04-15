@@ -1,4 +1,24 @@
 # Vervoerregio-Amsterdam | Release Canditate v2
+# Week 11-20
+
+## DLC
+ - [Analyseren🔎](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/1.-Analyseren)
+ - [Ontwerpen🖌](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/2.-Ontwerpen)
+ - [Bouwen🔨](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/3.-Bouwen)
+ - [Integreren🚀](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/4.-Integreren)
+ - [Testen📱](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/5.-Testen)
+
+## A11Y & W3 Validator 
+ - [A11Y](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/6.-A11Y)
+ - [W3 Validator](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/7.-W3-validator)
+
+## Reviews
+ - [Opdrachtgever meetings](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/8.-Opdrachtgever-meetings)
+ - [Sprint reviews](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/9.-Sprint-reviews)
+ - [Kampvuursessie](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/10.-Kampvuursessie)
+
+# Week 1 - 10
+
 
 ## DLC
  - [Analyseren🔎](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/1.-Analyseren)
