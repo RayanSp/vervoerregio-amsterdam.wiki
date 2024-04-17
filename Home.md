@@ -9,13 +9,13 @@
  - [Testen📱](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/5.-Testen-(Week-11%E2%80%9020))
 
 ## A11Y & W3 Validator 
- - [A11Y](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/6.-A11Y)
- - [W3 Validator](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/7.-W3-validator)
+ - [A11Y](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/A11Y)
+ - [W3 Validator](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/W3-validator)
 
 ## Reviews
- - [Opdrachtgever meetings](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/8.-Opdrachtgever-meetings)
- - [Sprint reviews](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/9.-Sprint-reviews)
- - [Kampvuursessie](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/10.-Kampvuursessie)
+ - [Opdrachtgever meetings](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Opdrachtgever-meetings)
+ - [Sprint reviews](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Sprint-reviews)
+ - [Kampvuursessie](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Kampvuursessie)
 
 ________________________________________________________________________________________________________________________
 
@@ -30,10 +30,10 @@ ________________________________________________________________________________
  - [Testen📱](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/5.-Testen)
 
 ## A11Y & W3 Validator 
- - [A11Y](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/6.-A11Y)
- - [W3 Validator](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/7.-W3-validator)
+ - [A11Y](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/A11Y)
+ - [W3 Validator](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/W3-validator)
 
 ## Reviews
- - [Opdrachtgever meetings](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/8.-Opdrachtgever-meetings)
- - [Sprint reviews](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/9.-Sprint-reviews)
- - [Kampvuursessie](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/10.-Kampvuursessie)
+ - [Opdrachtgever meetings](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Opdrachtgever-meetings)
+ - [Sprint reviews](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Sprint-reviews)
+ - [Kampvuursessie](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Kampvuursessie)
