@@ -8,7 +8,7 @@
  - [Integreren🚀](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/4.-integreren-(Week-11%E2%80%9020))
  - [Testen📱](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/5.-Testen-(Week-11%E2%80%9020))
 
-## Conventions
+## Afspraken
  - [Conventions](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Afspraken)
 
 ## A11Y & W3 Validator 
