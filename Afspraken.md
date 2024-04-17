@@ -17,3 +17,8 @@
 - Aangeven wanneer je iets wilt mergen 
 - Documenteren in de wiki aan de hand van de DLC
 - Dinsdag en donderdag werken wij zelfstandig aan ons **eigen project.** 
+
+***
+
+## Teamcanvas 
+.
