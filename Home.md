@@ -5,7 +5,7 @@
  - [Analyseren🔎](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/1.-Analyseren-(Week-11%E2%80%9020))
  - [Ontwerpen🖌](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/2.-Ontwerpen-(Week-11%E2%80%9020))
  - [Bouwen🔨](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/3.-Bouwen-(Week-11%E2%80%9020))
- - [Integreren🚀](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/4.-Integreren)
+ - [Integreren🚀](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/4.-integreren-(Week-11%E2%80%9020))
  - [Testen📱](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/5.-Testen)
 
 ## A11Y & W3 Validator 
