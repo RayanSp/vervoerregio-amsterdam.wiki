@@ -11,7 +11,7 @@
 
 ## Collaborating conventions
 
-- Maandag, woensdag en vrijdag werken wij aan het **teamproject**. 
+ - Maandag, woensdag en vrijdag werken wij aan het **teamproject**. 
  - Werken in branches
  - Strakke communicatie
  - Aangeven wanneer je iets wilt mergen 
