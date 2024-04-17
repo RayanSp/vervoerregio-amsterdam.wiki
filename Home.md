@@ -2,7 +2,7 @@
 # Week 11-20
 
 ## DLC
- - [Analyseren🔎](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/1.-Analyseren)
+ - [Analyseren🔎](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/1.-Analyseren-(Week-11%E2%80%9020))
  - [Ontwerpen🖌](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/2.-Ontwerpen)
  - [Bouwen🔨](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/3.-Bouwen)
  - [Integreren🚀](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/4.-Integreren)
