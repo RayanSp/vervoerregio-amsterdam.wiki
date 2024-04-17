@@ -8,13 +8,12 @@
 - Gebruik maken van gitmojis bij het committen 
 - Gebruik maken van comments bij complexe js code
 
+***
 
 ## Collaborating conventions
-
- - Maandag, woensdag en vrijdag werken wij aan het **teamproject**. 
- - Werken in branches
- - Strakke communicatie
- - Aangeven wanneer je iets wilt mergen 
- - Documenteren in de wiki aan de hand van de DLC
-
+- Maandag, woensdag en vrijdag werken wij aan het **teamproject**. 
+- Werken in branches
+- Strakke communicatie
+- Aangeven wanneer je iets wilt mergen 
+- Documenteren in de wiki aan de hand van de DLC
 - Dinsdag en donderdag werken wij zelfstandig aan ons **eigen project.** 
