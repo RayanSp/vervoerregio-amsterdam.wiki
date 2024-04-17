@@ -22,3 +22,11 @@
 
 ## Teamcanvas 
 .
+
+***
+
+## Projectboard
+
+Voor het projectboard heb ik voor de laatste 10 weken een tijdlijn toegevoegd. Op deze manier heb ik nog meer overzicht van de taken die openstaan en wanneer er aan gewerkt moet worden. 
+
+<img width="800" alt="Schermafbeelding 2024-04-17 om 11 22 01" src="https://github.com/RayanSp/vervoerregio-amsterdam/assets/112861069/2b178ebb-82bf-493d-af7e-65a92640a1eb">
