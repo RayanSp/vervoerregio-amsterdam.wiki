@@ -39,4 +39,35 @@ Hosting javascript schrijven (js boek David lezen).
 
 ## Fronteers meeting 
 
-coming soon... 
+### Cyd
+
+In 2018 is Cyd van de HVA met de opleiding CMD afgestudeerd. Tijdens de studie heeft Cyd stage gelopen bij (Maties?), tegenover Artis. Hier kon ze elke dag naar leuke diertjes kijken.
+
+In 2020 is ze begonnen met freelancen. Tussendoor heeft ze nog 5 maanden bij Lamalama gewerkt, maar hierna kreeg ze opeens veel klussen aangeboden.
+
+Verder heeft ze meegedaan aan Awwwards en is ze daar nu ook jury. In september mag ze mee naar Valencia hiervoor.
+
+Momenteel geeft ze dus les bij de fdnd opleiding, waar ze dit samen doet met oude CMD docenten.
+
+Cyd laat een aantal voorbeelden van haar werk zien en vertelt ons dat er veel saaie animaties zijn en dat dit beter kan.
+
+Ze vertelt over de Disney design principes:
+
+- Squash en strech
+- Anticipatie
+- Staging
+- Slow in slow out
+- Follow through and overlapping actions
+- Exaggeration
+
+Tijdens het maken van een animatie is het handig om een styleguide te hebben en om je aan de volgende drie vragen te houden:
+
+**Is het herkenbaar?**
+_Bij het maken voor de website van Talpa heeft Cyd een aantal regels opgesteld om zich hieraan te houden. Dit hielp haar._
+
+**__Is het bruikbaar?__**
+_Is de content te belangrijk voor een gekke animatie? Of is de animatie iets te vervelend? (Een beetje mag wel)_
+
+**__Is het mooi/fijn?__**
+
+### Jad
