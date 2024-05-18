@@ -70,4 +70,11 @@ _Is de content te belangrijk voor een gekke animatie? Of is de animatie iets te 
 
 **__Is het mooi/fijn?__**
 
+**Tips**
+
+- Practice makes perfect
+- When in doubt chous ease out
+- Less is more
+- Be consistent not repetative
+
 ### Jad
