@@ -78,4 +78,6 @@ _Is de content te belangrijk voor een gekke animatie? Of is de animatie iets te 
 - Less is more
 - Be consistent not repetative
 
+***
+
 ### Jad
