@@ -20,4 +20,4 @@
  - [Conventions](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Afspraken)
 
 ## Workshops
- - [Workshops](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Afspraken)
+ - [Workshops](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Workshops)
