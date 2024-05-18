@@ -36,3 +36,7 @@ Form states (progressive disclosure). Een formulier die meer uitklapt als je din
 Check code conventies van andere bedrijven.
 
 Hosting javascript schrijven (js boek David lezen).
+
+## Fronteers meeting 
+
+coming soon... 
