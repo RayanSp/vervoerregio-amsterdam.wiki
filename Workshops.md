@@ -1,19 +1,17 @@
 ## Filteren & maps
 > Week 12
 
-Vandaag hebben we van Justus een korte les gehad over het filteren en maps in Javascript. Hij was aan het live coden met ons en liet ons zien wat er bij elke stap gebeurde.
-
+Vandaag heeft Justus wat uitgelegd over het filteren en maps in Javascript. Hij heeft daarnaast ook in code een voorbeeld gegeven van hoe je dit zou kunnen gebruiken. 
 
 
 ## Client-side scripting for UX
 > Week 14
 
-Op maandag 6 mei hebben we van Krijn een les gehad over view transitions. Dit wordt nog niet door elke browser ondersteunt, maar Krijn zegt dat het over een jaar waarschijnlijk veel meer ondersteund zal zijn, dus hij wil ons dit meegeven.
+Op maandag 6 mei heeft Krijn laten zien hoe je view transitions kan toepassen. Het is erg simpel te implementeren en kan je website 'likeable' maken. Helaas wordt dit nog niet door elke browser ondersteund. Toch wilde hij dit even laten zien, omdat in de toekomst dit wel iets zou kunnen worden. 
 
-Wanneer je iets selecteert dan zou een stuk content langer worden en die nieuwe content laten zien, zonder dat het verschuift. Dit geeft met maar een paar regels code een hele cleane transition.
+De view-transitions kan je erg simpel houden met een kleine fade bij een page-transition, maar het kan ook complex worden met state transitions. 
 
-
-Verder heeft hij nog wat uitgelegd over loading states.
+Verder heeft hij nog wat uitgelegd over loading states, dit is iets wat ik wil toepassen bij een form die ik ga bouwen. 
 
 Hij heeft ons uitgelegd dat het slim is om loading state buttons te gebruiken. Op deze manier is het voor de gebruiker gelijk duidelijk dat de pagina nog aan het laden is.
 
@@ -21,7 +19,7 @@ Hij heeft ons uitgelegd dat het slim is om loading state buttons te gebruiken. O
 ## GSAP -Plugin
 > Week 14
 
-Tijdens de GSAP workshop van Cyd hebben we verschillende voorbeelden gezien van hoe je GSAP kunt gebruiken om prachtige animaties te maken. We hebben deze voorbeelden getest in CodePen, en ik zag een aantal animaties die ik graag zou willen gebruiken en aanpassen in mijn portfolio.
+Tijdens de GSAP workshop van Cyd hebben we verschillende voorbeelden gezien van hoe je GSAP kunt gebruiken om prachtige animaties te maken. We hebben deze voorbeelden getest in CodePen. Dit is iets wat ik in combinatie met view-transitions graag zou willen gebruiken voor mijn portfolio. 
 
 
 ## Progressive enhanced forms
