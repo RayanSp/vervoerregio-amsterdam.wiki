@@ -21,7 +21,14 @@
 ***
 
 ## Teamcanvas 
-.
+
+**Teamcanvas met Eliza**
+...
+
+
+**Teamcanvas met Mokhtar**
+![image](https://github.com/RayanSp/vervoerregio-amsterdam/assets/112861069/5ad53189-8cfd-47db-89e0-f2156ffb84fb)
+
 
 ***
 
