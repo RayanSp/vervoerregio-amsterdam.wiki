@@ -1,7 +1,7 @@
 # You don't know JS yet
 > 23/05
  
-<img src=https://github.com/Daniquedejong/visual-thinking/assets/112856683/3eb2893f-8ace-4a78-85a8-98193f7766b9%27>
+<img width="450" alt="Schermafbeelding 2024-02-05 om 11 54 02" src="https://github.com/Daniquedejong/visual-thinking/assets/112856683/3eb2893f-8ace-4a78-85a8-98193f7766b9%27">
  
  
 - "The best way to learn JS is to start writing JS." (Hoofdstuk 2)
