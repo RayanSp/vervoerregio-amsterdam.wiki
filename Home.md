@@ -21,3 +21,4 @@
 
 ## Workshops
  - [Workshops](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Workshops)
+ - [JS Studieclub](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/JS-Studieclub)
