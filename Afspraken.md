@@ -23,8 +23,7 @@
 ## Teamcanvas 
 
 **Teamcanvas met Eliza**
-...
-
+<img width="1400" alt="Screenshot 2024-06-01 at 10 34 45 AM" src="https://github.com/RayanSp/vervoerregio-amsterdam/assets/106411511/763a9708-f7b3-4d75-8329-123db3be7676">
 
 **Teamcanvas met Mokhtar**
 ![image](https://github.com/RayanSp/vervoerregio-amsterdam/assets/112861069/5ad53189-8cfd-47db-89e0-f2156ffb84fb)
