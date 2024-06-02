@@ -14,3 +14,9 @@ In deze meeting heb ik mijn werk van de afgelopen 3 weken gepresenteerd aan de o
 - Titel van de popup aanpassen (wettelijke verplichtingen)  
 - Radio button bij popup (ik hoef deze popup niet meer te zien)  
 - Dailog gebruiken bij popup
+
+
+## Week 15 
+> ##-##-##
+
+...
