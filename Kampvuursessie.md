@@ -11,5 +11,6 @@ https://miro.com/app/board/uXjVKcYvSdA=/
 
 Zie volledige bord [hier](https://miro.com/app/board/uXjVKcYvSdA=/)
 
+<img width="500" alt="Schermafbeelding 2024-05-22 om 11 06 42" src="https://github.com/RayanSp/vervoerregio-amsterdam/assets/112861069/753bcd98-7b88-453b-9860-22e7e7a15398">
 
-<img width="450" alt="Schermafbeelding 2024-05-22 om 11 06 42" src="https://github.com/RayanSp/vervoerregio-amsterdam/assets/112861069/30055268-0ef1-4ead-8567-f1550340e5b2">
+
