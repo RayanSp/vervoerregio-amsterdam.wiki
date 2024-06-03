@@ -7,7 +7,7 @@ https://miro.com/app/board/uXjVKcYvSdA=/
 
 
 ## Week 16
-> Kampvuursessie gehouden met Mokhtar, mijn nieuwe teamgenoot, die zich heeft aangesloten bij het project van Vervoerregio Amsterdam. Ik ben ervan overtuigd dat wij elke waardevolle tips hebben gegeven. Met de tips heb ik persoonlijk zelf ook veel gedaan. Zo heb ik bijvoorbeeld een animatie toegevoegd op mijn website omdat hij nu nog te simpel was, dat was 1 van mijn tips.
+> Kampvuursessie gehouden met Mokhtar, mijn nieuwe teamgenoot, die zich heeft aangesloten bij het project van Vervoerregio Amsterdam. Ik ben ervan overtuigd dat wij elkaar waardevolle tips hebben gegeven. Met de tips heb ik persoonlijk zelf ook veel gedaan. Zo heb ik bijvoorbeeld een animatie toegevoegd op mijn website omdat hij nu nog te simpel was, dat was 1 van mijn tips.
 
 Zie volledige bord [hier](https://miro.com/app/board/uXjVKcYvSdA=/)
 
