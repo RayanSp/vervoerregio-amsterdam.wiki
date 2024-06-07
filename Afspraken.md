@@ -6,6 +6,10 @@
 - We maken gebruik van Kebab Casing, hier heeft het vorige project team voor gekozen en gaan wij mee door. 
 - Goed beschrijvende commits
 - Gebruik maken van gitmojis bij het committen 
+ - New feature🔥
+ - Bug fix🪰
+ - Toevoeging💻
+ - aanpassing🔨
 - Gebruik maken van comments bij complexe js code
 
 ***
