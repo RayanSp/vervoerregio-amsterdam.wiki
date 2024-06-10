@@ -81,3 +81,49 @@ _Is de content te belangrijk voor een gekke animatie? Of is de animatie iets te 
 ***
 
 ### Jad
+Jad gaat iets vertellen over de View transitions. Hij doet momenteel aan Web performance consulting. Hij werkt veel met Javascript, typescript, html & css.
+
+Ai bot
+
+Onlangs heeft Jad een wandeling gedaan in het zuiden van Limburg. Hier hebben ze een keer een Hotel geboekt en na de boeking kreeg hij een whatsapp bericht van de AI bot van het hotel. Hiermee ging hij een beetje spelen en kijken wat hij allemaal kon. Hij was de bot aan het spammen en vroeg veel dingen over code. De bot reageerde allemaal antwoorden terug. Op een gegeven moment kreeg hij een medewerker in de chat die vertelde dat ze alles mee kon lezen.
+
+View transitions api
+
+Wat is het?
+
+Easily transition two states of the dom
+Two snap shots and animating them
+Live coding
+
+Jad heeft de title veranderd en nu kan hij gaan animeren.
+
+De browser maakt screenshots en met de view transition kan je deze in elkaar laten animeren.
+
+Als je hem tussendoor op pauze zet dan zie je dat de view transition eroverheen zit.
+
+We animaten eigenlijk alleen maar images.
+
+Cards animating
+
+Browser maakt 4 screenshots. Old en nieuw van de root (alles?) en de heading (title).
+
+Jad liet ons zien hoe je als je een card delete dat je met view transitions een andere card er weer overheen kon laten sliden. Dit deed hij met keyframes.
+
+Overig
+
+Startviewtransition kan dark naar light mode veranderen.
+Er komt een nieuwe pagina als je op een link klikt. Er komt een circel die groter wordt omheen naar de nieuwe pagina. De rondjes worden groter met clippath.
+Andere scenarios
+
+Css grid
+Back button nav
+Conclusie
+
+Flexibele api
+Future work
+
+View transitins for multuple page apps
+View tranistion type
+References and inspiration
+
+Bramus talks
