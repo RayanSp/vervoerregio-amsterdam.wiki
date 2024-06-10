@@ -89,41 +89,40 @@ Onlangs heeft Jad een wandeling gedaan in het zuiden van Limburg. Hier hebben ze
 
 View transitions api
 
-Wat is het?
+**Wat is het?**
+- Easily transition two states of the dom
+- Two snap shots and animating them
 
-Easily transition two states of the dom
-Two snap shots and animating them
-Live coding
+
+**Live coding**
 
 Jad heeft de title veranderd en nu kan hij gaan animeren.
-
 De browser maakt screenshots en met de view transition kan je deze in elkaar laten animeren.
-
 Als je hem tussendoor op pauze zet dan zie je dat de view transition eroverheen zit.
-
 We animaten eigenlijk alleen maar images.
 
-Cards animating
+
+**Cards animating**
 
 Browser maakt 4 screenshots. Old en nieuw van de root (alles?) en de heading (title).
-
 Jad liet ons zien hoe je als je een card delete dat je met view transitions een andere card er weer overheen kon laten sliden. Dit deed hij met keyframes.
 
-Overig
+**Overig**
+- Startviewtransition kan dark naar light mode veranderen.
+- Er komt een nieuwe pagina als je op een link klikt. Er komt een circel die groter wordt omheen naar de nieuwe pagina. De rondjes worden groter met clippath.
 
-Startviewtransition kan dark naar light mode veranderen.
-Er komt een nieuwe pagina als je op een link klikt. Er komt een circel die groter wordt omheen naar de nieuwe pagina. De rondjes worden groter met clippath.
-Andere scenarios
+**Andere scenarios**
+- Css grid
+- Back button nav
 
-Css grid
-Back button nav
-Conclusie
+**Conclusie**
+- Flexibele api
 
-Flexibele api
-Future work
 
-View transitins for multuple page apps
-View tranistion type
-References and inspiration
+**Future work**
+- View transitins for multuple page apps
+- View tranistion type
 
-Bramus talks
+
+**References and inspiration**
+- Bramus talks
