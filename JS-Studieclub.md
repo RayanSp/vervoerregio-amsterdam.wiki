@@ -82,7 +82,7 @@ actors = []; // Error!
 
 We gingen vandaag weer samenzitten voor de tweede Javascript club meeting. De nieuwe leden Ivar, Trisjan en Duneya deden vandaag ook mee. We gingen gezamelijk verder waar we vorige week gebleven waren. Deze week was wat technischer dan de vorige en dus wat moeilijker te begrijpen, maar doordat we elkaar constant hielpen en dingen aan elkaar uit aan het leggen waren tijdens het lezen zijn we er toch door gekomen.
 
-![WhatsApp Image 2024-05-31 at 12 00 39](https://github.com/RayanSp/vervoerregio-amsterdam/assets/112861069/e7cad0a2-50cd-4e9f-8426-ccc73f452318)
+<img width="450" alt="Schermafbeelding 2024-02-05 om 11 54 02" src="https://github.com/RayanSp/vervoerregio-amsterdam/assets/112861069/e7cad0a2-50cd-4e9f-8426-ccc73f452318">
 
 ### Hoisting part 2
 Ik ben er tijdens het schrijven van de week 2 notes achter gekomen dat hoisting wat dieper is dan ik eerst dacht. Hoisting werkt niet met let en const. Ze worden wel naar de top van de scope verplaatst maar komen terecht in een "temporal dead zone". Hoisting is dus alleen voor var en functie declaraties. Wel moet je erop letten dat deze twee soorten hoisting beide net iets anders werken.
