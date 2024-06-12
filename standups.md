@@ -20,15 +20,16 @@ Rayan gaat vandaag verder aan de slag met het formulier, hij gaat een post naar 
 Mokhtar gaat vandaag een start maken met het analyseren van axe devtools. Rayan gaat verder met het formulier en een probleem oplossen met vercel. 
 
 ## 27-05-2024
-
+Mokhtar gaat vandaag de accessibility checker implementeren. Rayan gaat verder met het formulier en een probleem oplossen met vercel. Mokhtar liep tegen problemen aan hiermee dus gaat hij een docent om hulp vragen.
 
 ## 29-05-2024
-
+Vandaag gaat Mokhtar beginnen met Axe implementeren in het project na advies te krijgen van docenten. Rayan gaat werken aan formulier enhancements na het probleem opgelost te hebben.
 
 ## 31-05-2024
-
+Vandaag begint Mokhtar Lighthouse te implementeren in het svelte projecte en begint Rayan met vertalingen maken voor de verschillende criteria na zijn vorige probleem op te lossen.
 
 ## 3-06-2024
-
+Vandaag gaat Mokhtar verder met de Lighthouse implementatie en voegt Rayan de vertaling toe aan de website via Hygraph.
 
 ## 5-06-2024
+Vandaag zet Mokhtar de puntjes op de i voor zijn huidige implementatie van de toegankelijkheidschecker en maakt Rayan de volledige vertaal functionaliteit af.
