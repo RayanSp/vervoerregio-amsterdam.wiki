@@ -16,8 +16,9 @@
  - [Sprint reviews](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Sprint-reviews)
  - [Kampvuursessie](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Kampvuursessie)
 
-## Afspraken
+## Samenwerken
  - [Conventions](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Afspraken)
+ - [Standups](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/standups)
 
 ## Workshops
  - [Workshops](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/Workshops)
