@@ -25,7 +25,7 @@ Vandaag ben ik samen met Mokhtar langs de opdrachtgever geweest. Hier hebben wij
  - Gesproken over de prioritering van de taken die nog openstaan 
  - Een inschatting gegeven over hoelang het zal duren om deze opdrachten/taken te realiseren. 
 
-Mijn presentatie bestond uit het presenteren van de geupdate detailpage, zo heb ik ervoor gezorgd dat er meer navigatie opties zijn op de pagina en is de pagina daarnaast ook een stuk overzichtelijk geworden. Dit komt door de mogelijkheid om content in- en uit te kunnen klappen. 
+Mijn presentatie bestond uit het presenteren van de geupdate detailpage, zo heb ik ervoor gezorgd dat er meer navigatie opties zijn op de pagina. Ook is er nu de mogelijkheid om content in- en uit te kunnen klappen, de reden dat ik dit heb gedaan heb ik ook onderbouwd. Door bepaalde content nog in te kunnen klappen, is de pagina nu een stuk overzichtelijker. Normaal gesproken is er een lijst aan criteria die momenteel te zien is op de pagina, nu deze ingeklapt kunnen worden ziet het er allemaal een stuk beter uit.   
 
 Vervolgens heb ik feedback gekregen, van deze feedback heb ik gelijk issues gemaakt en de juiste labels toegepast in overleg met de opdrachtgever. Hieronder zijn de issues te zien:
 
