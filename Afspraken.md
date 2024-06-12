@@ -16,6 +16,7 @@
 
 ## Collaborating conventions
 - Maandag, woensdag en vrijdag werken wij aan het **teamproject**. 
+- Dagelijkse standups, [zie standups hier]()
 - Werken in branches
 - Strakke communicatie
 - Aangeven wanneer je iets wilt mergen 
