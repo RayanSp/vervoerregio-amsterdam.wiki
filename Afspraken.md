@@ -16,7 +16,7 @@
 
 ## Collaborating conventions
 - Maandag, woensdag en vrijdag werken wij aan het **teamproject**. 
-- Dagelijkse standups, [zie standups hier]()
+- Dagelijkse standups, [zie standups hier](https://github.com/RayanSp/vervoerregio-amsterdam/wiki/standups)
 - Werken in branches
 - Strakke communicatie
 - Aangeven wanneer je iets wilt mergen 
